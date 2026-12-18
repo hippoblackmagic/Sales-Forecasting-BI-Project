@@ -1,0 +1,20 @@
+{
+  "trained_at": "2026-12-19T01:39:06",
+  "fingerprint": "81215|2024-12-31|27071273.43",
+  "targets": {
+    "revenue": {
+      "best_model": "Linear Regression",
+      "test_start": "2024-07-01",
+      "test_end": "2024-12-01",
+      "n_train": 42,
+      "n_test": 6
+    },
+    "units": {
+      "best_model": "Linear Regression",
+      "test_start": "2024-07-01",
+      "test_end": "2024-12-01",
+      "n_train": 42,
+      "n_test": 6
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "rows_raw": 82027,
+  "bad_dates_dropped": 0,
+  "duplicates_removed": 812,
+  "missing_before": {
+    "customer_name": 406,
+    "region": 406,
+    "quantity": 812,
+    "unit_price": 812
+  },
+  "invalid_rows_dropped": 0,
+  "rows_clean": 81215,
+  "date_min": "2021-01-01",
+  "date_max": "2024-12-31",
+  "eda": {
+    "n_products": 20,
+    "n_customers": 600,
+    "n_regions": 5,
+    "monthly_revenue_cv": 0.3110796837215795
+  }
+}
